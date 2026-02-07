@@ -1,0 +1,66 @@
+{
+  "project": {
+    "name": "airplane-simulator",
+    "level": "Starter",
+    "techStack": ["Three.js", "HTML5", "CSS3", "JavaScript"],
+    "created": "2026-02-07",
+    "lastUpdated": "2026-02-07",
+    "status": "enhanced",
+    "version": "2.0"
+  },
+  "features": {
+    "completed": [
+      "Project structure setup",
+      "Three.js integration",
+      "Highly detailed 3D airplane model with 30+ components",
+      "Realistic fuselage (nose cone, body, tail)",
+      "Main wings with wingtips and winglets",
+      "Tail assembly (vertical/horizontal stabilizers)",
+      "Rotating propeller (3 blades, speed-responsive)",
+      "Cockpit canopy (transparent windshield)",
+      "Landing gear (3 wheels with struts)",
+      "Antenna with ball tip",
+      "Navigation lights (red/green wingtips, blinking animation)",
+      "Landing spotlight",
+      "Improved metallic/glossy materials (shininess, specular)",
+      "Flight controls (WASD, Arrow keys, Q/E)",
+      "Flight physics (acceleration, rotation, roll)",
+      "3rd person camera system (improved distance)",
+      "HUD display (speed, altitude, score)",
+      "Environment (ground, sky, clouds)",
+      "Coin collection system (rotating coins, size growth)",
+      "Coin collection particle effects (golden sparkles)",
+      "Engine exhaust particle system (speed-responsive smoke)",
+      "Bomb avoidance system (user-added)",
+      "Dynamic score system"
+    ],
+    "pending": []
+  },
+  "learning": {
+    "concepts": [
+      "Three.js Scene, Camera, Renderer",
+      "Complex 3D model composition with Groups",
+      "Multiple geometries (Box, Cylinder, Cone, Sphere, Torus)",
+      "Material properties (color, transparency, shininess, specular)",
+      "Advanced lighting (PointLight, SpotLight, DirectionalLight)",
+      "Mesh positioning and rotation in 3D space",
+      "Parent-child relationships in object hierarchy",
+      "Animated objects (rotating propeller)",
+      "Particle systems (BufferGeometry, PointsMaterial)",
+      "Dynamic particle effects (exhaust smoke, collection sparkles)",
+      "Blinking lights animation with sine waves",
+      "Keyboard event handling",
+      "Animation loop with requestAnimationFrame",
+      "Vector mathematics for movement",
+      "Euler angles for rotation and roll",
+      "Camera.lookAt() for following objects",
+      "Distance calculation for collision detection",
+      "Dynamic object scaling",
+      "Temporary effect management"
+    ]
+  },
+  "pdca": {
+    "currentPhase": null,
+    "status": "Not started"
+  }
+}

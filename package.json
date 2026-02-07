@@ -1,0 +1,22 @@
+{
+  "name": "airplane-simulator",
+  "version": "1.0.0",
+  "description": "Three.js Airplane Flight Simulator Game",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "threejs",
+    "airplane",
+    "simulator",
+    "game",
+    "3d"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}

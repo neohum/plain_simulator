@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✈️ Airplane Flight Simulator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HUD (Heads-Up Display) -->
+    <div id="hud">
+        <div class="hud-panel">
+            <div class="hud-item">
+                <span class="hud-label">속도</span>
+                <span class="hud-value" id="speed">0</span>
+                <span class="hud-unit">km/h</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">고도</span>
+                <span class="hud-value" id="altitude">0</span>
+                <span class="hud-unit">m</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">점수</span>
+                <span class="hud-value" id="score">0</span>
+                <span class="hud-unit">점</span>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <h3>조작법</h3>
+            <div class="control-row">
+                <kbd>W</kbd> <kbd>↑</kbd> 가속
+            </div>
+            <div class="control-row">
+                <kbd>S</kbd> <kbd>↓</kbd> 감속
+            </div>
+            <div class="control-row">
+                <kbd>A</kbd> <kbd>←</kbd> 좌회전 + 좌로 기울기
+            </div>
+            <div class="control-row">
+                <kbd>D</kbd> <kbd>→</kbd> 우회전 + 우로 기울기
+            </div>
+            <div class="control-row">
+                <kbd>Q</kbd> 상승
+            </div>
+            <div class="control-row">
+                <kbd>E</kbd> 하강
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+    <!-- Main Game Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+/* ============================================
+   Reset & Base Styles
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    background: #000;
+}
+
+/* ============================================
+   Canvas Container
+   ============================================ */
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* ============================================
+   HUD (Heads-Up Display)
+   ============================================ */
+
+#hud {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+/* HUD Panel (속도, 고도) */
+.hud-panel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    min-width: 200px;
+}
+
+.hud-item {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.hud-item:last-child {
+    margin-bottom: 0;
+}
+
+.hud-label {
+    font-weight: 600;
+    margin-right: 10px;
+    color: #aaa;
+    min-width: 60px;
+}
+
+.hud-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4af;
+    margin-right: 5px;
+    min-width: 80px;
+    text-align: right;
+}
+
+.hud-unit {
+    font-size: 16px;
+    color: #aaa;
+}
+
+/* Controls Info */
+.controls-info {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    max-width: 250px;
+}
+
+.controls-info h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #4af;
+    text-align: center;
+}
+
+.control-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    gap: 8px;
+}
+
+.control-row:last-child {
+    margin-bottom: 0;
+}
+
+/* Keyboard Key Style */
+kbd {
+    display: inline-block;
+    padding: 4px 8px;
+    background: linear-gradient(180deg, #444, #222);
+    border: 1px solid #666;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    min-width: 28px;
+    text-align: center;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+    .hud-panel {
+        top: 10px;
+        left: 10px;
+        padding: 15px;
+        min-width: 150px;
+    }
+
+    .hud-value {
+        font-size: 24px;
+        min-width: 60px;
+    }
+
+    .hud-label {
+        font-size: 14px;
+    }
+
+    .controls-info {
+        bottom: 10px;
+        right: 10px;
+        padding: 15px;
+        max-width: 200px;
+    }
+
+    .controls-info h3 {
+        font-size: 16px;
+    }
+
+    .control-row {
+        font-size: 12px;
+    }
+
+    kbd {
+        padding: 3px 6px;
+        font-size: 10px;
+        min-width: 24px;
+    }
+}
+
+/* ============================================
+   Loading Animation (Optional)
+   ============================================ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+#hud {
+    animation: fadeIn 1s ease-in;
+}
+
+/* ============================================
+   Performance Optimization
+   ============================================ */
+
+#canvas-container canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
